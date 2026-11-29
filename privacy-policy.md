@@ -5,7 +5,7 @@ permalink: /privacy-policy.html
 
 # CYAS Tally 개인정보 처리방침
 
-시행일 2026-11-28  
+시행일 2026-11-29  
 앱 운영자 Ahn.CYAS  
 개인정보 문의 [bogey-locks-2m@icloud.com](mailto:bogey-locks-2m@icloud.com)
 
@@ -18,6 +18,7 @@ permalink: /privacy-policy.html
 ## 계정, 동기화 및 가족 공유
 
 - Google 또는 Apple 로그인 시 Firebase Authentication이 계정 식별자, 로그인 제공업체와 로그인 과정에서 제공되는 이메일·표시 이름을 처리합니다. 계정에 Apple 로그인을 연결하려면 앱에서 동의합니다.
+- Google 로그인 시 Google은 사용자의 로그인 승인 기록을 관리하기 위해 식별자를 처리하고, 부정 이용을 방지하기 위해 IP 주소에서 대략적인 위치를 추정할 수 있습니다. Firebase는 서비스 진단을 위해 앱과 SDK 정보를 처리할 수 있으며, 계정 삭제 함수를 호출할 때 함수 이름과 요청의 IP 주소를 처리합니다. [Google 로그인 데이터 안내](https://developers.google.com/identity/sign-in/ios/app-privacy), [Firebase 데이터 안내](https://firebase.google.com/docs/ios/app-store-data-collection)
 - 로그인한 뒤 선택한 클라우드 가계부에는 거래의 상세 내역, 날짜와 시간, 카테고리, 금액, 통화와 사용자가 저장한 장소·좌표, 작성자 식별자와 표시 이름, 저장한 월별 조회, 반복·할부 설정이 도쿄 리전의 Firebase Cloud Firestore에 저장됩니다. 클라우드 가계부에 접속하는 기기 간에 이 데이터를 동기화합니다.
 - 가족 가계부는 초대 코드를 통해 참여한 구성원이 거래와 저장 조회를 함께 볼 수 있습니다. 반복 거래 설정은 작성자 계정에서 관리하며 생성된 거래는 가족 가계부 참여자에게 표시됩니다. 가족 가계부 소유자에게는 소유권 이전 대상을 고를 때 기존 참여자의 표시 이름을 보여줍니다.
 - 가족 가계부를 저장 위치로 선택한 통장은 통장 이름, 통화, 기초 잔액과 수동 입출금의 유형·금액·날짜·메모·작성자 계정 식별자·표시 이름을 같은 Firestore에 저장합니다. 반복 입출금 설정도 같은 Firestore에 저장되며 작성한 계정이 관리합니다. 해당 가계부 참여자는 내역을 조회·추가·편집할 수 있으며, 각 내역에는 작성자의 표시 이름 또는 식별용 코드가 표시됩니다. 잔액 그래프와 통장 검색은 앱에서 해당 내역을 사용해 계산합니다.
@@ -44,7 +45,7 @@ permalink: /privacy-policy.html
 
 # CYAS Tallyのプライバシーポリシー
 
-適用開始日 2026-11-28  
+適用開始日 2026-11-29  
 アプリ運営者 Ahn.CYAS  
 個人情報に関する窓口 [bogey-locks-2m@icloud.com](mailto:bogey-locks-2m@icloud.com)
 
@@ -57,6 +58,7 @@ permalink: /privacy-policy.html
 ## アカウント・同期・家族共有
 
 - Google または Apple でログインすると、Firebase Authentication がアカウント識別子、ログイン提供元、およびログイン時に提供されるメールアドレスや表示名を処理します。既存のアカウントに Apple ログインを連携するには、アプリ内で同意が必要です。
+- Google ログインでは、Google がログインの許可を記録するためにユーザー識別子を処理し、不正利用防止のために IP アドレスからおおよその位置を推定する場合があります。Firebase はサービス診断のためにアプリと SDK の情報を処理する場合があり、アカウント削除の関数を呼び出す際は関数名とリクエスト元の IP アドレスを処理します。 [Google ログインのデータ開示](https://developers.google.com/identity/sign-in/ios/app-privacy)、[Firebase のデータ開示](https://firebase.google.com/docs/ios/app-store-data-collection)
 - ログイン後に選択したクラウド家計簿の取引の詳細、日時、カテゴリ、金額、通貨、保存した場所と座標、記入者の識別子と表示名、保存した月間表示、繰り返し取引・分割払いの設定は、東京リージョンの Firebase Cloud Firestore に保存されます。クラウド家計簿にアクセスする端末間でこれらのデータを同期します。
 - 招待コードで家族家計簿に参加したメンバーは、取引と保存した月間表示を閲覧できます。繰り返し取引の設定は作成したアカウントで管理し、生成された取引は参加者に表示されます。所有権の移行先を選ぶとき、所有者には既存メンバーの表示名が表示されます。
 - 家族家計簿を保存先に選んだ口座では、口座名、通貨、開始残高と、手入力した入出金の種類・金額・日付・メモ・記入者のアカウント識別子・表示名を同じ Firestore に保存します。繰り返し入出金の設定も同じ Firestore に保存され、作成したアカウントで管理します。家計簿の参加者は履歴を閲覧・追加・編集でき、履歴には記入者の表示名または識別用コードが表示されます。残高グラフと履歴検索はアプリ内で履歴データを使って処理します。
@@ -83,7 +85,7 @@ permalink: /privacy-policy.html
 
 # CYAS Tally Privacy Policy
 
-Effective November 28, 2026  
+Effective November 29, 2026  
 App operator Ahn.CYAS  
 Privacy contact [bogey-locks-2m@icloud.com](mailto:bogey-locks-2m@icloud.com)
 
@@ -96,6 +98,7 @@ The on-device ledger stores transactions, selected transaction locations, saved 
 ## Sign-in, sync, and family sharing
 
 - Firebase Authentication processes your account identifier, sign-in provider, and any email address or display name supplied by Google or Apple during sign-in. Linking Apple sign-in to an existing account requires your consent in the app.
+- Google Sign-In processes a user identifier to record sign-in permissions and may use your IP address to estimate your general location for fraud prevention. Firebase may process app and SDK information for service diagnostics. When the app calls the account deletion function, Firebase processes the function name and the request's IP address. [Google Sign-In data disclosure](https://developers.google.com/identity/sign-in/ios/app-privacy), [Firebase data disclosure](https://firebase.google.com/docs/ios/app-store-data-collection)
 - The selected cloud ledger stores transaction details, dates and times, categories, amounts, currencies, saved places and coordinates, author identifiers and display names, saved monthly views, and recurring and installment settings in Firebase Cloud Firestore in the Tokyo region. This lets the app sync the ledger across devices.
 - Family ledger members join through an invite code. They can view transactions and saved monthly views. A member manages their own recurring settings, and resulting transactions are visible to the family ledger. Owners can see members' display names when assigning a new owner.
 - An account created in a family ledger stores its name, currency, opening balance, and manually entered deposits and withdrawals in the same Firestore database. Entries contain a type, amount, date, note, author account identifier, and display name. Recurring bank settings are stored in the same database and managed by the account that created them. Members of the selected ledger can view, add, and edit entries. Entries show the author's display name or an identifying code. The app uses the entries to calculate balances and search the account history.
